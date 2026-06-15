@@ -3,7 +3,7 @@
 **Organisation:** ACME Corp (Fictional SMB)  
 **Industry:** Retail — accepts payment cards online and in-store  
 **Employees:** ~200  
-**Assessor:** [Your Name]  
+**Assessor:** Caleb Rorich  
 **Assessment Date:** 2024-01  
 **Framework:** PCI DSS v4.0  
 **Scope:** Cardholder Data Environment (CDE) — e-commerce platform, point-of-sale systems, payment processing server
